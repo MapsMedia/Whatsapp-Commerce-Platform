@@ -1,0 +1,26 @@
+Environment / secrets
+.env
+.env.
+!.env.example
+
+Local configuration
+config/local.php
+
+User uploads
+uploads/*
+!uploads/.htaccess
+
+OS files
+.DS_Store
+Thumbs.db
+
+Editors
+.vscode/
+.idea/
+
+Logs
+.log
+
+Temporary files
+.tmp
+.temp
