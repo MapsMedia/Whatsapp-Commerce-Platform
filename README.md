@@ -75,3 +75,47 @@ platform/    → Platform functionality
 store/       → Storefront functionality
 database.sql → Database structure
 index.html   → Main storefront entry
+
+
+My focus included:
+Front-end interface development
+Responsive web design
+JavaScript functionality
+PHP backend development
+Database integration
+API development
+E-commerce workflows
+Administrative interfaces
+User experience design
+System structure and organisation
+
+Design Approach:
+The interface was designed around a simple principle: Make commerce feel familiar.
+
+Instead of introducing a complicated checkout experience, the platform uses WhatsApp as the bridge between the customer's shopping experience and the business.
+This approach is particularly relevant for small businesses that already communicate with customers through WhatsApp.
+
+Development Approach:
+The project follows an iterative development process:
+
+UNDERSTAND
+    ↓
+DESIGN
+    ↓
+BUILD
+    ↓
+TEST
+    ↓
+ITERATE
+
+The goal was not simply to create a storefront, but to explore how a lightweight commerce system could connect the customer experience, business operations and communication workflow.
+
+Project Status:
+This project is an ongoing development project. Features and architecture may continue to evolve as the platform is refined.
+
+Author:
+Maipelo Seema
+Software Developer · Digital Builder
+
+Technology with taste.
+South Africa · Open to remote opportunities
